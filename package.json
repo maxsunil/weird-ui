@@ -1,9 +1,17 @@
 {
   "name": "weird-ui",
   "version": "0.0.2",
+  "description": "A tailwind component library similar to shadcn/ui",
   "main": "dist/index.js",
   "module": "dist/index.js",
   "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
   "bin": {
     "weird-ui": "./dist/cli/index.js"
   },

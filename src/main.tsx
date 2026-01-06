@@ -11,5 +11,5 @@ createRoot(document.getElementById('root')!).render(
 
 import "./index.css";
 
-export * from "./components/button";
+export * from "./components/ui/button/index.ts";
 // export * from "./components/card";
